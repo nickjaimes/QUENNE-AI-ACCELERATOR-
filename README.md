@@ -186,3 +186,12 @@ This makes QUENNE a green-AI research platform.
 Define how intelligence should be computed before it is scaled.
 
 That is QUENNE’s role.
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. COMPLETE PROJECT PACKAGE`
+2. `2. COMPREHENSIVE WHITEPAPER`
+3. `3. TECHNICAL SPECIFICATION`
+4. `4. TECHNICAL IMPLEMENTATION`
